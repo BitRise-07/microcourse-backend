@@ -629,7 +629,7 @@ If the same key is used within the cache TTL, the previous response will be retu
 
 ### Admin User
 ```
-Email: raushan.r.8789@gmail.com
+Email: abc@gmail.com
 Password: Admin@123
 ```
 
